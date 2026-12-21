@@ -18,7 +18,7 @@ unclutter -idle 0 >/dev/null 2>&1 &
 xrandr --output HDMI-1 --auto >/dev/null 2>&1 || true
 
 while true; do
-  chromium \
+  chromium-browser \
     --kiosk \
     --disable-dev-shm-usage \
     --no-sandbox \
